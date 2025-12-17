@@ -1,0 +1,1281 @@
+{
+    "manifest_version": "1.0.21",
+    "title": "Bazzer \u2013 Influencer Marketing Agency Elementor Template Kit",
+    "page_builder": "elementor",
+    "kit_version": "1.0.0",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/templatekit.jegtheme.com",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": null,
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Tab Influencer",
+            "screenshot": "screenshots\/tab-influencer.jpg",
+            "source": "templates\/tab-influencer.json",
+            "preview_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/template-kit\/tab-influencer\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Home",
+            "screenshot": "screenshots\/home.jpg",
+            "source": "templates\/home.json",
+            "preview_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/template-kit\/home\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-home",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "About Us",
+            "screenshot": "screenshots\/about-us.jpg",
+            "source": "templates\/about-us.json",
+            "preview_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/template-kit\/about-us\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "MetForm Appointment",
+            "screenshot": "screenshots\/metform-appointment.jpg",
+            "source": "templates\/metform-appointment.json",
+            "preview_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/template-kit\/metform-appointment\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Services",
+            "screenshot": "screenshots\/services.jpg",
+            "source": "templates\/services.json",
+            "preview_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/template-kit\/services\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Influencer",
+            "screenshot": "screenshots\/influencer.jpg",
+            "source": "templates\/influencer.json",
+            "preview_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/template-kit\/influencer\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Pricing",
+            "screenshot": "screenshots\/pricing.jpg",
+            "source": "templates\/pricing.json",
+            "preview_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/template-kit\/pricing\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "FAQ",
+            "screenshot": "screenshots\/faq.jpg",
+            "source": "templates\/faq.json",
+            "preview_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/template-kit\/faq\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Blog",
+            "screenshot": "screenshots\/blog.jpg",
+            "source": "templates\/blog.json",
+            "preview_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/template-kit\/blog\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Single Blog",
+            "screenshot": "screenshots\/single-blog.jpg",
+            "source": "templates\/single-blog.json",
+            "preview_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/template-kit\/single-blog\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-post",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "MetForm Contact",
+            "screenshot": "screenshots\/metform-contact.jpg",
+            "source": "templates\/metform-contact.json",
+            "preview_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/template-kit\/metform-contact\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact",
+            "screenshot": "screenshots\/contact.jpg",
+            "source": "templates\/contact.json",
+            "preview_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/template-kit\/contact\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Header",
+            "screenshot": "screenshots\/header.jpg",
+            "source": "templates\/header.json",
+            "preview_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/template-kit\/header\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Footer",
+            "screenshot": "screenshots\/footer.jpg",
+            "source": "templates\/footer.json",
+            "preview_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/template-kit\/footer\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "404 Page",
+            "screenshot": "screenshots\/404-page.jpg",
+            "source": "templates\/404-page.json",
+            "preview_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/template-kit\/404-page\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-404",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "Jeg Elementor Kit",
+            "version": "2.4.2",
+            "file": "jeg-elementor-kit\/jeg-elementor-kit.php",
+            "author": "Jegstudio"
+        },
+        {
+            "name": "MetForm",
+            "version": "1.5.4",
+            "file": "metform\/metform.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "Elementor",
+            "version": "3.5.3",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        }
+    ],
+    "images": [
+        {
+            "filename": "stylish-young-woman-blogger-recording-make-up-video-guide-on-beauty-tips-e1651201789292.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/stylish-young-woman-blogger-recording-make-up-video-guide-on-beauty-tips-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/tab-influencer.json",
+                    "name": "Tab Influencer"
+                }
+            ],
+            "filesize": 175619,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-QU2ZKN9"
+        },
+        {
+            "filename": "asia-woman-micro-influencer-record-live-viral-video-camera-at-home-studio--e1651201676886.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/asia-woman-micro-influencer-record-live-viral-video-camera-at-home-studio--800x422.jpg",
+            "templates": [
+                {
+                    "source": "templates\/tab-influencer.json",
+                    "name": "Tab Influencer"
+                }
+            ],
+            "filesize": 133178,
+            "dimensions": [
+                1920,
+                1013
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-4WFDWDE"
+        },
+        {
+            "filename": "beautiful-caucasian-nail-master-influencer-having-video-chat-or-making-a-blog-e1651201708174.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/beautiful-caucasian-nail-master-influencer-having-video-chat-or-making-a-blog-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/tab-influencer.json",
+                    "name": "Tab Influencer"
+                }
+            ],
+            "filesize": 213608,
+            "dimensions": [
+                1920,
+                1282
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-38DYQHK"
+        },
+        {
+            "filename": "testimonial-A8E2W8S.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/testimonial-A8E2W8S.jpg",
+            "templates": [
+                {
+                    "source": "templates\/tab-influencer.json",
+                    "name": "Tab Influencer"
+                }
+            ],
+            "filesize": 30058,
+            "dimensions": [
+                160,
+                160
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-A8E2W8S"
+        },
+        {
+            "filename": "testimonial-N8572T7-1.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/testimonial-N8572T7-1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/tab-influencer.json",
+                    "name": "Tab Influencer"
+                }
+            ],
+            "filesize": 29574,
+            "dimensions": [
+                160,
+                160
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-N8572T7"
+        },
+        {
+            "filename": "testimonial-83S5W35-1.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/testimonial-83S5W35-1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/tab-influencer.json",
+                    "name": "Tab Influencer"
+                }
+            ],
+            "filesize": 17155,
+            "dimensions": [
+                160,
+                160
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-83S5W35"
+        },
+        {
+            "filename": "portrait-of-asian-senior-female-manager-at-desk-in-the-office-e1651201751372.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/portrait-of-asian-senior-female-manager-at-desk-in-the-office-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/tab-influencer.json",
+                    "name": "Tab Influencer"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 149806,
+            "dimensions": [
+                1920,
+                1281
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-MJJ9KQK"
+        },
+        {
+            "filename": "influence.png",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/influence.png",
+            "templates": [
+                {
+                    "source": "templates\/tab-influencer.json",
+                    "name": "Tab Influencer"
+                }
+            ],
+            "filesize": 32785,
+            "dimensions": [
+                220,
+                220
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-M6NJPEF"
+        },
+        {
+            "filename": "bg-hero.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/bg-hero-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 101602,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-UKTFPUF"
+        },
+        {
+            "filename": "image-JABMMXD.png",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/image-JABMMXD.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 310233,
+            "dimensions": [
+                460,
+                551
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-JABMMXD"
+        },
+        {
+            "filename": "Slider.png",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/Slider.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 318,
+            "dimensions": [
+                16,
+                119
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/templatekit.jegtheme.com\/bazzer\/"
+        },
+        {
+            "filename": "circle.png",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/circle.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 27635,
+            "dimensions": [
+                200,
+                200
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/templatekit.jegtheme.com\/bazzer\/"
+        },
+        {
+            "filename": "arab-male-influencer-shooting-video-review-of-modern-tablet-computer-on-professional-dslr-camera-at-e1651201628317.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/arab-male-influencer-shooting-video-review-of-modern-tablet-computer-on-professional-dslr-camera-at-800x521.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 203604,
+            "dimensions": [
+                1920,
+                1250
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-M8DALDN"
+        },
+        {
+            "filename": "female-influencer-vlogging-online-with-smartphone-cam-and-laptop-from-home-e1651201762745.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/female-influencer-vlogging-online-with-smartphone-cam-and-laptop-from-home-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 169502,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-JWQ5T8R"
+        },
+        {
+            "filename": "asset-2JWMP5-e1643027730693.png",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/asset-2JWMP5-e1643027730693-800x400.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/influencer.json",
+                    "name": "Influencer"
+                }
+            ],
+            "filesize": 26053,
+            "dimensions": [
+                1000,
+                500
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-7730693"
+        },
+        {
+            "filename": "asset-FGBAZS-e1643027771875.png",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/asset-FGBAZS-e1643027771875-800x400.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/influencer.json",
+                    "name": "Influencer"
+                }
+            ],
+            "filesize": 32425,
+            "dimensions": [
+                1000,
+                500
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-7771875"
+        },
+        {
+            "filename": "asset-BAD6Z7-e1643027741100.png",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/asset-BAD6Z7-e1643027741100-800x400.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/influencer.json",
+                    "name": "Influencer"
+                }
+            ],
+            "filesize": 33422,
+            "dimensions": [
+                1000,
+                500
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-7741100"
+        },
+        {
+            "filename": "asset-C4F2ZCT-e1643027747228.png",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/asset-C4F2ZCT-e1643027747228-800x400.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/influencer.json",
+                    "name": "Influencer"
+                }
+            ],
+            "filesize": 36460,
+            "dimensions": [
+                1000,
+                500
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-7747228"
+        },
+        {
+            "filename": "influencers-vlogging-from-home-e1651167225573.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/influencers-vlogging-from-home-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/influencer.json",
+                    "name": "Influencer"
+                }
+            ],
+            "filesize": 320129,
+            "dimensions": [
+                1900,
+                1268
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-XVAC7NF"
+        },
+        {
+            "filename": "social-media-influencer.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/social-media-influencer-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 298547,
+            "dimensions": [
+                2000,
+                1333
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-YWQZ3WP"
+        },
+        {
+            "filename": "girl-blogger-influencer-talking-smartphone-live-recording-video-blog-on-social-network-at-home--e1651201513200.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/girl-blogger-influencer-talking-smartphone-live-recording-video-blog-on-social-network-at-home--800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 171359,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-J72NUBZ"
+        },
+        {
+            "filename": "social-media-influencer-reviewing-fashion-shoe-smiling-young-man-vlogging-e1651201519173.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/social-media-influencer-reviewing-fashion-shoe-smiling-young-man-vlogging-800x532.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 249443,
+            "dimensions": [
+                1920,
+                1278
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-GUY4CA8"
+        },
+        {
+            "filename": "bg-2.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/bg-2-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 128391,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/black-white-soft-fluid-backgrounds-SYU4FQP"
+        },
+        {
+            "filename": "portrait-of-male-designer-at-desk-in-creative-studio-e1651201782669.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/portrait-of-male-designer-at-desk-in-creative-studio-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 185217,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-RWYCCMD"
+        },
+        {
+            "filename": "advertisement-people-and-emotion-concept-close-up-portrait-of-smart-and-creative-young-asian-e1651201741459.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/advertisement-people-and-emotion-concept-close-up-portrait-of-smart-and-creative-young-asian-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 170434,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-99PBPBP"
+        },
+        {
+            "filename": "people-business-teamwork-and-cooperation-concept-creative-happy-young-woman-and-bearded-man-desig-e1651201733336.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/people-business-teamwork-and-cooperation-concept-creative-happy-young-woman-and-bearded-man-desig-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 156900,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-94A6LRU"
+        },
+        {
+            "filename": "multicultural-group-of-marketing-managers-holding-hands-together-in-office-teamwork-concept-e1651201843166.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/multicultural-group-of-marketing-managers-holding-hands-together-in-office-teamwork-concept-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 243438,
+            "dimensions": [
+                1920,
+                1282
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-XLG4CBK"
+        },
+        {
+            "filename": "modern-bald-manager-standing-at-digital-board-PMVSWNF.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/modern-bald-manager-standing-at-digital-board-PMVSWNF-800x999.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 197510,
+            "dimensions": [
+                820,
+                1024
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-PMVSWNF"
+        },
+        {
+            "filename": "girl-influencer-use-microphone-wear-headphone-record-content-with-smart-phone-for-online--e1651201660277.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/girl-influencer-use-microphone-wear-headphone-record-content-with-smart-phone-for-online--800x450.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 184361,
+            "dimensions": [
+                1920,
+                1080
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-Z3ECHTF"
+        },
+        {
+            "filename": "cheerful-software-developer-X2BPNGR.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/cheerful-software-developer-X2BPNGR-800x999.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 305218,
+            "dimensions": [
+                820,
+                1024
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-X2BPNGR"
+        },
+        {
+            "filename": "agent-with-paper-3TGW9UD.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/agent-with-paper-3TGW9UD-800x999.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 230258,
+            "dimensions": [
+                820,
+                1024
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-3TGW9UD"
+        },
+        {
+            "filename": "influencers-vlogging-from-home-3-e1651167284568.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/influencers-vlogging-from-home-3-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                }
+            ],
+            "filesize": 323348,
+            "dimensions": [
+                1910,
+                1275
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-K6HG8CN"
+        },
+        {
+            "filename": "african-american-managers-showing-marketing-presentation-e1651201858245.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/african-american-managers-showing-marketing-presentation-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 269527,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-RV6YESW"
+        },
+        {
+            "filename": "background-1.png",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/background-1-800x450.png",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 42350,
+            "dimensions": [
+                1024,
+                576
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.freepik.com\/free-vector\/halftone-background-with-lines_13295060.htm"
+        },
+        {
+            "filename": "arrow.png",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/arrow.png",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/influencer.json",
+                    "name": "Influencer"
+                }
+            ],
+            "filesize": 3121,
+            "dimensions": [
+                675,
+                90
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/templatekit.jegtheme.com\/bazzer\/"
+        },
+        {
+            "filename": "influencers-vlogging-from-home-2-e1651201570623.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/influencers-vlogging-from-home-2-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/influencer.json",
+                    "name": "Influencer"
+                }
+            ],
+            "filesize": 321378,
+            "dimensions": [
+                1900,
+                1268
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-YQGRLAY"
+        },
+        {
+            "filename": "image-RJVNKZM.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/image-RJVNKZM.jpg",
+            "templates": [
+                {
+                    "source": "templates\/influencer.json",
+                    "name": "Influencer"
+                }
+            ],
+            "filesize": 68295,
+            "dimensions": [
+                544,
+                687
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-RJVNKZM"
+        },
+        {
+            "filename": "image-HJXFYTY.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/image-HJXFYTY.jpg",
+            "templates": [
+                {
+                    "source": "templates\/influencer.json",
+                    "name": "Influencer"
+                }
+            ],
+            "filesize": 60872,
+            "dimensions": [
+                544,
+                687
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-HJXFYTY"
+        },
+        {
+            "filename": "portrait-of-good-looking-brunette-woman-smiles-too-UCETKXG.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/portrait-of-good-looking-brunette-woman-smiles-too-UCETKXG.jpg",
+            "templates": [
+                {
+                    "source": "templates\/influencer.json",
+                    "name": "Influencer"
+                }
+            ],
+            "filesize": 115568,
+            "dimensions": [
+                544,
+                687
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-UCETKXG"
+        },
+        {
+            "filename": "carefree-joyful-guy-makes-rock-n-roll-gesture-bri-24DLVB5.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/carefree-joyful-guy-makes-rock-n-roll-gesture-bri-24DLVB5.jpg",
+            "templates": [
+                {
+                    "source": "templates\/influencer.json",
+                    "name": "Influencer"
+                }
+            ],
+            "filesize": 122911,
+            "dimensions": [
+                544,
+                687
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-24DLVB5"
+        },
+        {
+            "filename": "image-6CHT7KZ.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/image-6CHT7KZ.jpg",
+            "templates": [
+                {
+                    "source": "templates\/influencer.json",
+                    "name": "Influencer"
+                }
+            ],
+            "filesize": 61480,
+            "dimensions": [
+                544,
+                687
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-6CHT7KZ"
+        },
+        {
+            "filename": "image-PHWVSSD.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/image-PHWVSSD.jpg",
+            "templates": [
+                {
+                    "source": "templates\/influencer.json",
+                    "name": "Influencer"
+                }
+            ],
+            "filesize": 81485,
+            "dimensions": [
+                544,
+                687
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-PHWVSSD"
+        },
+        {
+            "filename": "image-JFNGYQL.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/image-JFNGYQL.jpg",
+            "templates": [
+                {
+                    "source": "templates\/influencer.json",
+                    "name": "Influencer"
+                }
+            ],
+            "filesize": 86287,
+            "dimensions": [
+                544,
+                687
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-JFNGYQL"
+        },
+        {
+            "filename": "image-XPZF67S.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/image-XPZF67S.jpg",
+            "templates": [
+                {
+                    "source": "templates\/influencer.json",
+                    "name": "Influencer"
+                }
+            ],
+            "filesize": 66084,
+            "dimensions": [
+                544,
+                687
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-XPZF67S"
+        },
+        {
+            "filename": "office-staff-analyze-marketing-data-on-the-office-desk--e1651201852629.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/office-staff-analyze-marketing-data-on-the-office-desk--800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 178404,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-LYP9AWU"
+        },
+        {
+            "filename": "answering-questions-of-investors-e1651201868852.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/answering-questions-of-investors-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                }
+            ],
+            "filesize": 235124,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-76MQTND"
+        },
+        {
+            "filename": "strategy-marketing-concept-e1651201615198.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/strategy-marketing-concept-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                },
+                {
+                    "source": "templates\/single-blog.json",
+                    "name": "Single Blog"
+                }
+            ],
+            "filesize": 165154,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-CTJ5YH9"
+        },
+        {
+            "filename": "smiling-influencer-recording-mouse-review-with-smartphone-e1651201643430.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/smiling-influencer-recording-mouse-review-with-smartphone-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                },
+                {
+                    "source": "templates\/single-blog.json",
+                    "name": "Single Blog"
+                }
+            ],
+            "filesize": 209397,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-WRTB6G8"
+        },
+        {
+            "filename": "girl-blogger-influencer-talking-smartphone-live-recording-video-blog-on-social-network-at-home-1-1-e1651201559501.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/girl-blogger-influencer-talking-smartphone-live-recording-video-blog-on-social-network-at-home-1-1-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/single-blog.json",
+                    "name": "Single Blog"
+                },
+                {
+                    "source": "templates\/404-page.json",
+                    "name": "404 Page"
+                }
+            ],
+            "filesize": 187913,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-V3AAP2J"
+        },
+        {
+            "filename": "famous-young-influencer-recording-the-unboxing-of-a-phone-e1651201701764.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/famous-young-influencer-recording-the-unboxing-of-a-phone-800x450.jpg",
+            "templates": [
+                {
+                    "source": "templates\/single-blog.json",
+                    "name": "Single Blog"
+                }
+            ],
+            "filesize": 203301,
+            "dimensions": [
+                1920,
+                1080
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-93BGUQV"
+        },
+        {
+            "filename": "logo-bazzer.png",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/logo-bazzer.png",
+            "templates": [
+                {
+                    "source": "templates\/header.json",
+                    "name": "Header"
+                }
+            ],
+            "filesize": 8441,
+            "dimensions": [
+                744,
+                169
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/templatekit.jegtheme.com\/bazzer\/"
+        },
+        {
+            "filename": "logo-2.png",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/bazzer\/wp-content\/uploads\/sites\/270\/2022\/04\/logo-2.png",
+            "templates": [
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 7886,
+            "dimensions": [
+                744,
+                169
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/templatekit.jegtheme.com\/bazzer\/"
+        }
+    ]
+}
